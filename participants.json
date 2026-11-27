@@ -1,0 +1,20 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "task_order": {
+    "Description": "Experimental laparoscopic training task order"
+  },
+  "t1_completion_min": {
+    "Description": "Task 1 completion time",
+    "Units": "min"
+  },
+  "t2_completion_min": {
+    "Description": "Task 2 completion time",
+    "Units": "min"
+  },
+  "t1r_completion_min": {
+    "Description": "Task 1 retention completion time",
+    "Units": "min"
+  }
+}
