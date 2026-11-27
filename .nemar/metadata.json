@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zakeri, Zohreh": {},
+    "Mansfield, Neil": {
+      "orcid": "0000-0001-6769-1721"
+    },
+    "Sunderland, Caroline": {
+      "orcid": "0000-0001-7484-1345"
+    },
+    "Omurtag, Ahmet": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3648065",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-020-69553-3",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.imu.2020.100457",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001028",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001028",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "112 MB (32 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of continuous physiological data recorded during simulated and experimental laparoscopic surgery tasks. It was used to cross-validate models of cognitive load built with linear regression and artificial neural networks. The data were originally released on Zenodo and converted to BIDS for open sharing.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "laparoscopic surgery"
+    },
+    {
+      "term": "artificial neural networks"
+    },
+    {
+      "term": "linear regression"
+    },
+    {
+      "term": "simulation"
+    }
+  ],
+  "source_hash": "abbf055cea495c85439d4e54c17efbec1c42b2bbd69c1e28dfbfe1b392e314e2"
+}
