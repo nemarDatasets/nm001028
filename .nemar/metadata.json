@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset accompanying a study on cross-validating models of continuous data from simulation and experiment. The recordings come from a laparoscopic surgery simulation task and were used to compare linear regression and artificial neural network models. The data were originally released on Zenodo and converted to SNIRF/BIDS format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zakeri, Zohreh": {},
     "Mansfield, Neil": {
@@ -11,6 +15,26 @@
     },
     "Omurtag, Ahmet": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "laparoscopic surgery"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "artificial neural networks"
+    },
+    {
+      "term": "linear regression"
+    },
+    {
+      "term": "cross-validation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.3648065",
@@ -38,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "112 MB (32 files)"
   ],
@@ -55,26 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of continuous physiological data recorded during simulated and experimental laparoscopic surgery tasks. It was used to cross-validate models of cognitive load built with linear regression and artificial neural networks. The data were originally released on Zenodo and converted to BIDS for open sharing.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "cognitive load"
-    },
-    {
-      "term": "laparoscopic surgery"
-    },
-    {
-      "term": "artificial neural networks"
-    },
-    {
-      "term": "linear regression"
-    },
-    {
-      "term": "simulation"
-    }
-  ],
-  "source_hash": "abbf055cea495c85439d4e54c17efbec1c42b2bbd69c1e28dfbfe1b392e314e2"
+  "source_hash": "123681e5eeee6281fce82bb268bc9acd66509f72c7a0c6880306d2d883e0cbc4"
 }
