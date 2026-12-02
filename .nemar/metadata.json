@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from 31 participants performing a laparoscopic surgery task, recorded with an Artinis OctaMon device at 10 Hz. The data support cross-validation of models of continuous data from simulation and experiment, using linear regression and artificial neural networks. This is a BIDS conversion of the original Zenodo release with signal-identical SNIRF recordings.",
+  "description": "Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The dataset includes 16-channel amplitude recordings at 760 and 850 nm, with task, rest and baseline event markers and per-participant task order and completion times. It supports modeling of cognitive load in laparoscopic surgery with linear regression and artificial neural networks.",
+  "methods_description": "fNIRS data were acquired over the prefrontal cortex with an Artinis OctaMon system (8 sources, 2 detectors, 16 channels, 760/850 nm) at 10 Hz while participants performed laparoscopic trainer-box tasks. The original recordings were converted to BIDS-NIRS SNIRF format without filtering or resampling, and task/rest markers were exported to events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,21 +21,23 @@
       "term": "fNIRS"
     },
     {
-      "term": "laparoscopic surgery"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Laparoscopy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010535"
     },
     {
       "term": "cognitive load"
     },
     {
+      "term": "prefrontal cortex"
+    },
+    {
       "term": "artificial neural networks"
-    },
-    {
-      "term": "linear regression"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,6 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS recordings were acquired with an Artinis OctaMon device at a sampling rate of 10 Hz while participants performed a laparoscopy task. Data are stored in SNIRF format; optode positions are not available in the original recordings.",
-  "source_hash": "86cad161e401177e16b4918268078b6f9264336ebb0cf20a60dd15eaf3485cf7"
+  "source_hash": "6984f88d380e1877c11c4acbb58fc5fe61e80afa8f91fe7a9f24976f324a472d"
 }
