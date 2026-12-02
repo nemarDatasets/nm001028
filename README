@@ -2,6 +2,11 @@
 
 BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
 
+
+## Citation and contact
+
+Zakeri, Zohreh, Mansfield, Neil, Sunderland, Caroline, Omurtag, Ahmet. "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks". https://zenodo.org/record/3648066. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://zenodo.org/record/3648066
@@ -14,3 +19,12 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 31 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The Ethical Committee of the College of Science and Technology at the Nottingham Trent University approved the study and all research was performed in accordance with relevant guidelines. (springer_jats:10.1038/s41598-020-69553-3).
+
+## At a glance
+
+- 31 participant(s); 31 SNIRF recording(s); task(s): laparoscopy; device (sidecar): Artinis OctaMon; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
