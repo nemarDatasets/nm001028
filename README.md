@@ -1,15 +1,17 @@
 # Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks
 
-## What this dataset is
+This BIDS dataset contains the continuous prefrontal fNIRS recordings of 31 participants performing Ring Transfer and Threading on a laparoscopic trainer at Nottingham Trent University. The task label `laparoscopy` covers both tasks and the repetition of the first. The EEG recordings and simulated data are outside the scope of this conversion.
 
-Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants (`sub-01` through `sub-31`) performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading) at Nottingham Trent University, released on Zenodo (record 3648066, `doi:10.5281/zenodo.3648066`) with Zakeri et al. (2020, *Scientific Reports*, doi:10.1038/s41598-020-69553-3; *Informatics in Medicine Unlocked*, doi:10.1016/j.imu.2020.100457).
-
-Each recording stores 16 continuous-wave amplitude channels (8 sources, 2 detectors; 760 nm and 850 nm) acquired with an Artinis OctaMon system at 10.0 Hz, together with task-order and completion-time metadata in `participants.tsv` and task/rest/baseline event markers in `*_events.tsv`.
+The study reported 38 volunteers and excluded seven, as described in the Methods of the Scientific Reports paper. The 31 complete datasets reported there match the 31 participants in the Zenodo record.
 
 ## Source
 
-- Source record: https://zenodo.org/records/3648066 (`doi:10.5281/zenodo.3648066`)
-- License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
+Zakeri, Zohreh, Mansfield, Neil, Sunderland, Caroline, and Omurtag, Ahmet (2020). [Zenodo record 3648066](https://zenodo.org/records/3648066), DOI [10.5281/zenodo.3648066](https://doi.org/10.5281/zenodo.3648066).
+
+Zenodo classifies this record as a journal article. Its only file is the [data archive](https://zenodo.org/records/3648066/files/Data.zip) (`Data.zip`, 11,358,175,256 bytes). The archive contains 62 EEGLAB file pairs and one CSV table. The recordings here come from that archive. The two article DOIs below identify related papers.
+
+The Zenodo record lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This copy uses that license (see `LICENSE`). Credit the creators, cite the record and identify the changes described under Conversion.
+
 - Associated publications:
   - Zakeri Z, Mansfield N, Sunderland C, Omurtag A. *Scientific Reports* (2020), https://doi.org/10.1038/s41598-020-69553-3
   - Zakeri Z, Mansfield N, Sunderland C, Omurtag A. *Informatics in Medicine Unlocked* (2020), https://doi.org/10.1016/j.imu.2020.100457
@@ -40,9 +42,9 @@ Not converted:
 
 `derivatives/neuralreport/` holds an automated signal quality report on these recordings. Open `report.html` in a browser.
 
-## SNIRF container notes
+## SNIRF metadata
 
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+The eight source–detector pairs each contribute two wavelength channels. The SNIRF header uses the BIDS participant label and fixed placeholders for measurement date and time. These fields cannot be used to reconstruct acquisition dates. Missing 3-D probe positions are represented by NaN in SNIRF and `n/a` in the optode tables.
 
 ## Known limitations
 
@@ -55,11 +57,3 @@ Not converted:
 > The Ethical Committee of the College of Science and Technology at the Nottingham Trent University approved the study and all research was performed in accordance with relevant guidelines.
 
 Source: Zakeri et al. (2020), *Scientific Reports*, https://doi.org/10.1038/s41598-020-69553-3.
-
-## Citation and contact
-
-Zakeri, Zohreh, Mansfield, Neil, Sunderland, Caroline, Omurtag, Ahmet. "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks". Zenodo, https://zenodo.org/records/3648066 (`doi:10.5281/zenodo.3648066`), and *Scientific Reports* (2020), https://doi.org/10.1038/s41598-020-69553-3.
-
-## At a glance
-
-- 31 participant(s); 31 SNIRF recording(s); 16 CW-amplitude channels (8 sources, 2 detectors; 760/850 nm); device (sidecar): Artinis OctaMon; sampling 10.0 Hz; 23.583 h total; task(s): laparoscopy (what was and was not converted is listed in Conversion above).

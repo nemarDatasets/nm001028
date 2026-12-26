@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "Authors": [
     "Zakeri, Zohreh",
     "Mansfield, Neil",
@@ -25,5 +25,5 @@
       "Version": "3648066"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Cite Zakeri, Mansfield, Sunderland and Omurtag, Zenodo record 3648066 (https://doi.org/10.5281/zenodo.3648066), identify the fNIRS subset and conversion, and link to https://creativecommons.org/licenses/by/4.0/."
 }

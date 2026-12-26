@@ -1,3 +1,8 @@
+1.0.9	2026-12-26
+	- Identify the Zenodo data archive, its record type and its CC BY 4.0 terms in README. Clarify attribution and cohort selection.
+	- Define the task, rest and baseline markers in event sidecars and document SNIRF date and time placeholders.
+	- Regenerate the quality report for all 31 recordings. No signal or event values changed.
+
 1.0.8	2026-12-26
 	- README: stated how the SNIRF amplitude counts were recovered from the deposited OxySoft log values, and which 16 of the 32 source rows each file keeps. No recording changed.
 	- LICENSE checked against the official CC-BY-4.0 text.
