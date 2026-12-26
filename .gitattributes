@@ -1,1 +1,2 @@
 derivatives/neuralreport/** annex.largefiles=nothing
+sub-*/nirs/*.snirf annex.largefiles=nothing
