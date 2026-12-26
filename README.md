@@ -27,7 +27,7 @@ Each recording stores 16 continuous-wave amplitude channels (8 sources, 2 detect
 
 ## Conversion
 
-The source archive (`Data.zip`) holds one fNIRS and one EEG recording per participant in EEGLAB format (`.set`/`.fdt`), and one table of task performance and workload scores. The 31 fNIRS recordings were converted to SNIRF (`sub-*/nirs/`) without filtering or resampling. Task and rest markers were exported to `*_events.tsv`, and task order and completion times to `participants.tsv`.
+The source archive (`Data.zip`) holds one fNIRS and one EEG recording per participant in EEGLAB format (`.set`/`.fdt`), and one table of task performance and workload scores. The 31 fNIRS recordings were converted to SNIRF (`sub-*/nirs/`). No filtering, resampling or epoching was applied. The deposited EEGLAB values are the Artinis OxySoft log representation `log10(2^16 / counts)`; the SNIRF files store continuous-wave amplitude counts recovered as `10^(4.81648 - deposited value)`, so the stored unit is counts and `*_channels.tsv` gives `units` as `n/a`. Each source file holds 32 receiver-transmitter rows; the 16 rows kept here are sources `S1`-`S4` with detector `D1` and sources `S5`-`S8` with detector `D2`, each at 760 nm then 850 nm, the OctaMon wavelength order. Task and rest markers were exported to `*_events.tsv`, and task order and completion times to `participants.tsv`.
 
 Not converted:
 

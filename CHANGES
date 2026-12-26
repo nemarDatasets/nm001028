@@ -1,3 +1,11 @@
+1.0.8	2026-12-26
+	- README: stated how the SNIRF amplitude counts were recovered from the deposited OxySoft log values, and which 16 of the 32 source rows each file keeps. No recording changed.
+	- LICENSE checked against the official CC-BY-4.0 text.
+
+1.0.7	2026-12-26
+	- SNIRF files: the SubjectID header field now holds the BIDS subject label. No signal, time or marker value changed.
+	- Quality report regenerated on the updated files.
+
 1.0.6	2026-12-26
 	- Added derivatives/neuralreport, an automated signal quality report on the 31 SNIRF recordings.
 	- README: described the quality report. No recording changed.
@@ -31,4 +39,4 @@
 	- No data value was changed; README and *_nirs.json sidecars document the above.
 
 1.0.0	2026-11-27
-	- Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+	- First BIDS version, converted from the Zenodo record.
