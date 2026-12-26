@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "Prefrontal continuous-wave fNIRS recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The dataset includes 16 CW-amplitude channels per recording, task, rest and baseline event markers, and task order and completion times. It was converted to BIDS from a Zenodo release and supports modelling of cognitive load in laparoscopic surgery.",
-  "methods_description": "Recordings were acquired with an Artinis OctaMon system at 10 Hz (760 and 850 nm; 8 sources, 2 detectors) over the prefrontal cortex while participants performed laparoscopic tasks with interleaved rest periods. The original EEGLAB-format fNIRS files were converted to SNIRF without filtering or resampling.",
+  "description": "Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The data were acquired with an Artinis OctaMon system and are provided in SNIRF format with task, rest, and baseline event markers plus task-order and completion-time metadata. The dataset supports studies of cognitive load and models of continuous physiological data in laparoscopic surgery training.",
+  "methods_description": "Sixteen continuous-wave amplitude channels (8 sources, 2 detectors; 760 and 850 nm) were recorded over the prefrontal cortex at 10 Hz with an Artinis OctaMon while participants performed laparoscopic tasks (T1, T2, and a repetition of T1) separated by rest periods. Source EEGLAB recordings were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "laparoscopic surgery"
     },
     {
@@ -30,17 +33,14 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "artificial neural networks"
-    },
-    {
-      "term": "linear regression"
+      "term": "neural networks"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1016/j.imu.2020.100457",
@@ -72,11 +72,12 @@
     "224 MB (63 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0093febdb72ad390665fd4a9d1af331c366b0538746c6655fee2aad10b8b1317"
+  "source_hash": "7fdbf758aedb71eb55c9300ac27287eed495baacecf65982b811d4d4a930c8b7"
 }
