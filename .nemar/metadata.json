@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The data were acquired with an Artinis OctaMon system and are provided in SNIRF format with task, rest, and baseline event markers plus task-order and completion-time metadata. The dataset supports studies of cognitive load and models of continuous physiological data in laparoscopic surgery training.",
-  "methods_description": "Sixteen continuous-wave amplitude channels (8 sources, 2 detectors; 760 and 850 nm) were recorded over the prefrontal cortex at 10 Hz with an Artinis OctaMon while participants performed laparoscopic tasks (T1, T2, and a repetition of T1) separated by rest periods. Source EEGLAB recordings were converted to SNIRF without filtering or resampling.",
+  "description": "Prefrontal continuous-wave fNIRS recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading), converted to BIDS/SNIRF from a Zenodo release. Each recording has 16 CW-amplitude channels (760 and 850 nm) sampled at 10 Hz with task, rest and baseline event markers. Task order and completion times are provided to support modelling of cognitive load during laparoscopic surgery.",
+  "methods_description": "Recordings were acquired with an Artinis OctaMon system at 10 Hz (8 sources, 2 detectors, 760 and 850 nm) over the prefrontal cortex while participants performed laparoscopic trainer-box tasks (Ring Transfer and Threading) with baseline, rest and task periods. Original EEGLAB files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,16 +21,20 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "laparoscopic surgery"
     },
     {
       "term": "cognitive load"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "neural networks"
@@ -40,7 +44,7 @@
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.imu.2020.100457",
@@ -79,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7fdbf758aedb71eb55c9300ac27287eed495baacecf65982b811d4d4a930c8b7"
+  "source_hash": "5aa941e6bcf96a639c1e79699d90f9a7a91e714c8ce582ca0003e7765178e738"
 }
