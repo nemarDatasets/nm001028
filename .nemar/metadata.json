@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "This dataset contains continuous prefrontal fNIRS recordings from 31 participants performing Ring Transfer and Threading tasks on a laparoscopic trainer. Recordings were made with an Artinis OctaMon at 10 Hz and converted to SNIRF in BIDS format, with events marking baseline, rest periods and task intervals. It is a BIDS conversion of the fNIRS subset of a Zenodo record that also holds EEG data, which is not included here.",
-  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon (10 Hz, 16 channels from 8 sources and 2 detectors at 760 and 850 nm) while participants performed laparoscopic Ring Transfer and Threading tasks, with the first task repeated. The source EEGLAB files hold the OxySoft log representation of the signal, which was converted to continuous-wave amplitude counts in SNIRF. No filtering, resampling or epoching was applied. Task and rest markers were exported to events files.",
+  "description": "This dataset provides continuous prefrontal fNIRS recordings from 31 participants performing laparoscopic Ring Transfer and Threading tasks on a trainer at Nottingham Trent University. The recordings were converted to BIDS/SNIRF from a Zenodo deposit and include baseline, rest and task event markers plus task order and completion times. The data support research on physiological correlates of cognitive load in laparoscopic surgery.",
+  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon at 10 Hz, using 8 sources and 2 detectors at 760 and 850 nm (16 channels). Participants performed two laparoscopic tasks and a repetition of the first, with rest periods between them. Source EEGLAB files were converted to SNIRF without filtering, resampling or epoching.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,28 +21,40 @@
       "term": "fNIRS"
     },
     {
-      "term": "laparoscopic surgery"
+      "term": "Laparoscopy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010535"
     },
     {
       "term": "cognitive load"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "surgical training"
+    },
+    {
+      "term": "workload"
+    },
+    {
+      "term": "Near-Infrared Spectroscopy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "Neural Networks, Computer",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016571"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1016/j.imu.2020.100457",
@@ -81,5 +93,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "24dcd4b53c08ba2839beb42a5ba30b36ad0356dc756dd87080226bdd3b640f6a"
+  "source_hash": "8cd70bc8fc834c7a44cce5d01c93784612212439557889a8f486c18148f8d599"
 }
