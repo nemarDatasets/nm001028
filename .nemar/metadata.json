@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "This dataset provides continuous prefrontal fNIRS recordings from 31 participants performing Ring Transfer and Threading tasks on a laparoscopic trainer at Nottingham Trent University. Recordings were made with an Artinis OctaMon at 10 Hz and converted to SNIRF. They include event markers for baseline, rest, and task intervals, plus task order and completion times. It is an fNIRS-only BIDS conversion of a Zenodo record that also holds EEG and simulated data.",
-  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon (10 Hz, 8 sources, 2 detectors, 760 and 850 nm, 16 channels per recording) while participants performed laparoscopic Ring Transfer and Threading tasks. Source EEGLAB files were converted to SNIRF without filtering, resampling or epoching. Deposited log-intensity values were converted back to amplitude counts. Task and rest markers were exported to events files.",
+  "description": "This dataset contains continuous prefrontal fNIRS recordings from 31 participants performing Ring Transfer and Threading tasks on a laparoscopic trainer. Recordings were made with an Artinis OctaMon at 10 Hz and converted to SNIRF in BIDS format, with events marking baseline, rest periods and task intervals. It is a BIDS conversion of the fNIRS subset of a Zenodo record that also holds EEG data, which is not included here.",
+  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon (10 Hz, 16 channels from 8 sources and 2 detectors at 760 and 850 nm) while participants performed laparoscopic Ring Transfer and Threading tasks, with the first task repeated. The source EEGLAB files hold the OxySoft log representation of the signal, which was converted to continuous-wave amplitude counts in SNIRF. No filtering, resampling or epoching was applied. Task and rest markers were exported to events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,9 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "workload"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
@@ -40,7 +42,7 @@
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.imu.2020.100457",
@@ -79,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f6e699906f876c123ac13ae96c383ce488d8862b4269db901e775497025944ed"
+  "source_hash": "24dcd4b53c08ba2839beb42a5ba30b36ad0356dc756dd87080226bdd3b640f6a"
 }
