@@ -1,3 +1,9 @@
+1.0.5	2026-12-26
+	- README: listed what was not converted (EEG, 16 of 32 source fNIRS rows, the end of the sub-31 recording, error counts and NASA-TLX scores).
+	- README and participants.json: completion times are minutes.seconds, not decimal minutes; T1R is the repetition of the first task, not a retention test. No values changed.
+	- README: explained the T1, T2, T1R and boundary event labels.
+	- SourceDatasets: URL and DOI now both point to Zenodo record 3648066.
+
 1.0.4	2026-12-26
 	- Subject labels renamed to sub-01 through sub-31 (participant order in participants.tsv); no mapping columns added.
 	- participants.tsv participant_id updated to the new labels; *_events.tsv, *_channels.tsv, *_nirs.json, *_optodes.tsv and *_coordsystem.json renamed to match.
