@@ -1,3 +1,6 @@
+1.0.11	2026-12-26
+	- Refreshed the quality report from the complete Git checkout of all 31 SNIRF recordings.
+
 1.0.10	2026-12-26
 	- Store all 31 small SNIRF files directly in Git. Replaced eight annex pointers with their byte-identical recordings.
 
