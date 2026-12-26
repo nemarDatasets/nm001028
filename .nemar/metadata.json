@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The data were collected with an Artinis OctaMon system and are organized in BIDS-NIRS (SNIRF) format with task, rest and baseline event markers and per-participant completion times. The dataset supports modeling of continuous physiological data and cognitive load in laparoscopic surgery using linear regression and artificial neural networks.",
-  "methods_description": "fNIRS was recorded over the prefrontal cortex with an Artinis OctaMon continuous-wave system (8 sources, 2 detectors, 16 channels, 760 and 850 nm) at 10 Hz while participants performed laparoscopic trainer-box tasks. Recordings were converted from the original Zenodo archive to SNIRF without filtering or resampling.",
+  "description": "Prefrontal continuous-wave fNIRS recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The dataset includes 16 CW-amplitude channels per recording, task, rest and baseline event markers, and task order and completion times. It was converted to BIDS from a Zenodo release and supports modelling of cognitive load in laparoscopic surgery.",
+  "methods_description": "Recordings were acquired with an Artinis OctaMon system at 10 Hz (760 and 850 nm; 8 sources, 2 detectors) over the prefrontal cortex while participants performed laparoscopic tasks with interleaved rest periods. The original EEGLAB-format fNIRS files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,12 +21,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "laparoscopy"
+      "term": "laparoscopic surgery"
     },
     {
       "term": "cognitive load"
@@ -36,14 +31,12 @@
     },
     {
       "term": "artificial neural networks"
+    },
+    {
+      "term": "linear regression"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.3648065",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
@@ -63,6 +56,11 @@
       "identifier": "https://nemar.org/dataset/nm001028",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.3648066",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -80,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "226d07e3a627c6b9729d8a4ff6d2e984227d980f3ae0b716aaecf5ee77b81d2d"
+  "source_hash": "0093febdb72ad390665fd4a9d1af331c366b0538746c6655fee2aad10b8b1317"
 }
