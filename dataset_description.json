@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
     "Zakeri, Zohreh",
     "Mansfield, Neil",
@@ -11,7 +11,7 @@
     "Omurtag, Ahmet"
   ],
   "EthicsApprovals": [
-    "The Ethical Committee of the College of Science and Technology at the Nottingham Trent University approved the study and all research was performed in accordance with relevant guidelines. (springer_jats:10.1038/s41598-020-69553-3)"
+    "The Ethical Committee of the College of Science and Technology at the Nottingham Trent University approved the study and all research was performed in accordance with relevant guidelines."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/record/3648066",
