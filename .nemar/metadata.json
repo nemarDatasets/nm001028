@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The dataset includes 16-channel amplitude recordings at 760 and 850 nm, with task, rest and baseline event markers and per-participant task order and completion times. It supports modeling of cognitive load in laparoscopic surgery with linear regression and artificial neural networks.",
-  "methods_description": "fNIRS data were acquired over the prefrontal cortex with an Artinis OctaMon system (8 sources, 2 detectors, 16 channels, 760/850 nm) at 10 Hz while participants performed laparoscopic trainer-box tasks. The original recordings were converted to BIDS-NIRS SNIRF format without filtering or resampling, and task/rest markers were exported to events files.",
+  "description": "Prefrontal continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading). The data were collected with an Artinis OctaMon system and are organized in BIDS-NIRS (SNIRF) format with task, rest and baseline event markers and per-participant completion times. The dataset supports modeling of continuous physiological data and cognitive load in laparoscopic surgery using linear regression and artificial neural networks.",
+  "methods_description": "fNIRS was recorded over the prefrontal cortex with an Artinis OctaMon continuous-wave system (8 sources, 2 detectors, 16 channels, 760 and 850 nm) at 10 Hz while participants performed laparoscopic trainer-box tasks. Recordings were converted from the original Zenodo archive to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Laparoscopy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010535"
+      "term": "laparoscopy"
     },
     {
       "term": "cognitive load"
@@ -77,9 +75,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6984f88d380e1877c11c4acbb58fc5fe61e80afa8f91fe7a9f24976f324a472d"
+  "source_hash": "226d07e3a627c6b9729d8a4ff6d2e984227d980f3ae0b716aaecf5ee77b81d2d"
 }
