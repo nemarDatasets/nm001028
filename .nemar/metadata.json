@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "Prefrontal continuous-wave fNIRS recordings from 31 participants performing basic laparoscopic trainer-box tasks (Ring Transfer and Threading), converted to BIDS/SNIRF from a Zenodo release. Each recording has 16 CW-amplitude channels (760 and 850 nm) sampled at 10 Hz with task, rest and baseline event markers. Task order and completion times are provided to support modelling of cognitive load during laparoscopic surgery.",
-  "methods_description": "Recordings were acquired with an Artinis OctaMon system at 10 Hz (8 sources, 2 detectors, 760 and 850 nm) over the prefrontal cortex while participants performed laparoscopic trainer-box tasks (Ring Transfer and Threading) with baseline, rest and task periods. Original EEGLAB files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset provides continuous prefrontal fNIRS recordings from 31 participants performing Ring Transfer and Threading tasks on a laparoscopic trainer at Nottingham Trent University. Recordings were made with an Artinis OctaMon at 10 Hz and converted to SNIRF. They include event markers for baseline, rest, and task intervals, plus task order and completion times. It is an fNIRS-only BIDS conversion of a Zenodo record that also holds EEG and simulated data.",
+  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon (10 Hz, 8 sources, 2 detectors, 760 and 850 nm, 16 channels per recording) while participants performed laparoscopic Ring Transfer and Threading tasks. Source EEGLAB files were converted to SNIRF without filtering, resampling or epoching. Deposited log-intensity values were converted back to amplitude counts. Task and rest markers were exported to events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,29 +27,25 @@
       "term": "cognitive load"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "workload"
     },
     {
-      "term": "neural networks"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1016/j.imu.2020.100457",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001028",
@@ -83,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5aa941e6bcf96a639c1e79699d90f9a7a91e714c8ce582ca0003e7765178e738"
+  "source_hash": "f6e699906f876c123ac13ae96c383ce488d8862b4269db901e775497025944ed"
 }
