@@ -36,6 +36,10 @@ Not converted:
 - The end of the `sub-31` recording. The source file is 22,116 s long; the file here stops at 3,880 s, after the last rest period (`R4`).
 - The task error counts and NASA-TLX workload scores in the source table.
 
+## Quality report
+
+`derivatives/neuralreport/` holds an automated signal quality report on these recordings. Open `report.html` in a browser.
+
 ## SNIRF container notes
 
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
