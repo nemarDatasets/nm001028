@@ -1,9 +1,9 @@
 {
-  "Name": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
+  "Name": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks: fNIRS recordings from 31 participants during a laparoscopic task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "Authors": [
     "Zakeri, Zohreh",
     "Mansfield, Neil",

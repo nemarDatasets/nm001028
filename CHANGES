@@ -1,3 +1,8 @@
+1.0.12	2026-12-27
+	- Rebuilt all 31 SNIRF files value-by-value in HDF5 w-mode (gzip=1) with SubjectID=sub-XX and MeasurementDate/Time=1985-01-01/00:00:00, stored as mode-120000 git-annex symlinks on nemar-s3 (superseding the earlier direct-Git storage note in 1.0.10).
+	- Regenerated derivatives/neuralreport/ in regular Git.
+	- Expanded dataset Name / README.md H1 to specify the fNIRS modality, 31-participant cohort, and laparoscopic task paradigm.
+
 1.0.11	2026-12-26
 	- Refreshed the quality report from the complete Git checkout of all 31 SNIRF recordings.
 
