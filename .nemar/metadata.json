@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks",
-  "description": "This dataset provides continuous prefrontal fNIRS recordings from 31 participants performing laparoscopic Ring Transfer and Threading tasks on a trainer at Nottingham Trent University. The recordings were converted to BIDS/SNIRF from a Zenodo deposit and include baseline, rest and task event markers plus task order and completion times. The data support research on physiological correlates of cognitive load in laparoscopic surgery.",
-  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon at 10 Hz, using 8 sources and 2 detectors at 760 and 850 nm (16 channels). Participants performed two laparoscopic tasks and a repetition of the first, with rest periods between them. Source EEGLAB files were converted to SNIRF without filtering, resampling or epoching.",
+  "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks: fNIRS recordings from 31 participants during a laparoscopic task",
+  "description": "This dataset contains continuous prefrontal fNIRS recordings from 31 participants performing laparoscopic Ring Transfer and Threading tasks on a trainer at Nottingham Trent University. The recordings were converted to SNIRF from a Zenodo deposit and are accompanied by event markers for baseline, rest, and task intervals, plus task order and completion times. The dataset supports research on cognitive load and physiological correlates in laparoscopic surgery.",
+  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon at 10 Hz (8 sources, 2 detectors, 760 and 850 nm) while participants performed two laparoscopic tasks and repeated the first. Source EEGLAB files were converted to SNIRF with no filtering, resampling, or epoching. Deposited log-intensity values were converted back to continuous-wave amplitude counts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,24 +37,14 @@
       "term": "surgical training"
     },
     {
-      "term": "workload"
-    },
-    {
-      "term": "Near-Infrared Spectroscopy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Neural Networks, Computer",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016571"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41598-020-69553-3",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.imu.2020.100457",
@@ -83,7 +73,7 @@
     "nirs"
   ],
   "sizes": [
-    "224 MB (63 files)"
+    "374 MB (125 files)"
   ],
   "formats": [
     ".html",
@@ -93,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8cd70bc8fc834c7a44cce5d01c93784612212439557889a8f486c18148f8d599"
+  "source_hash": "75d18fb8c831e356076ae08149108a71d4599016ee2e212f71a4369ac30e02fd"
 }
