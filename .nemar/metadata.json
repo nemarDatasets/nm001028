@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks: fNIRS recordings from 31 participants during a laparoscopic task",
-  "description": "This dataset contains continuous prefrontal fNIRS recordings from 31 participants performing laparoscopic Ring Transfer and Threading tasks on a trainer at Nottingham Trent University. The recordings were converted to SNIRF from a Zenodo deposit and are accompanied by event markers for baseline, rest, and task intervals, plus task order and completion times. The dataset supports research on cognitive load and physiological correlates in laparoscopic surgery.",
-  "methods_description": "Prefrontal fNIRS was recorded with an Artinis OctaMon at 10 Hz (8 sources, 2 detectors, 760 and 850 nm) while participants performed two laparoscopic tasks and repeated the first. Source EEGLAB files were converted to SNIRF with no filtering, resampling, or epoching. Deposited log-intensity values were converted back to continuous-wave amplitude counts.",
+  "description": "This dataset contains continuous prefrontal fNIRS recordings from 31 participants performing laparoscopic Ring Transfer and Threading tasks on a trainer at Nottingham Trent University. Recordings were made with an Artinis OctaMon at 10 Hz and converted to SNIRF with event markers for baseline, rest periods and task intervals. It is a BIDS conversion of the fNIRS subset of a Zenodo record that also held EEG and simulated data, supporting research on cognitive load and workload in laparoscopic surgery.",
+  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis OctaMon (8 sources, 2 detectors, 760 and 850 nm, 10 Hz) while participants performed two laparoscopic tasks, Ring Transfer and Threading, plus a repetition of the first task. Rest periods and task intervals were marked as events. Source EEGLAB files were converted to SNIRF without filtering, resampling or epoching.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,9 +21,14 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "laparoscopic surgery"
+    },
+    {
       "term": "Laparoscopy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010535"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "cognitive load"
@@ -34,10 +39,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "surgical training"
+      "term": "workload"
     },
     {
-      "term": "SNIRF"
+      "term": "neural networks"
     }
   ],
   "related_identifiers": [
@@ -49,7 +54,7 @@
     {
       "identifier": "10.1016/j.imu.2020.100457",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001028",
@@ -73,7 +78,7 @@
     "nirs"
   ],
   "sizes": [
-    "374 MB (125 files)"
+    "37.61 MB (32 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "75d18fb8c831e356076ae08149108a71d4599016ee2e212f71a4369ac30e02fd"
+  "source_hash": "d6fadeee61a17a6dc9f456a0dda236e923901931df0be07809fbef632b5dc4d8"
 }
