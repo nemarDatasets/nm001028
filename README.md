@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001028-blue)](https://doi.org/10.82901/nemar.nm001028)
+
 # Cross-validating models of continuous data from simulation and experiment by using linear regression and artificial neural networks: fNIRS recordings from 31 participants during a laparoscopic task
 
 This BIDS dataset contains the continuous prefrontal fNIRS recordings of 31 participants performing Ring Transfer and Threading on a laparoscopic trainer at Nottingham Trent University. The task label `laparoscopy` covers both tasks and the repetition of the first. The EEG recordings and simulated data are outside the scope of this conversion.
